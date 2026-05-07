@@ -58,3 +58,4 @@ Complete Flutter implementation of all 5 StyleSnap screens with full navigation,
 If error:
 flutter clean → flutter pub get → flutter run
 # StyleShape-Mobile-App
+# Style-Shape-Fashion-Mobile-App
